@@ -1,0 +1,122 @@
+[
+  {
+    "title": "test",
+    "excerpt": "test",
+    "content": "tset",
+    "coverImage": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80",
+    "author": "tset",
+    "category": "News Releases",
+    "slug": "test",
+    "publishedAt": "2026-01-21T02:18:59.060Z"
+  },
+  {
+    "title": "Persistence Test",
+    "excerpt": "Unique test for persistence check.",
+    "content": "Unique content for the persistence test. This should be visible after refresh.",
+    "coverImage": "https://images.unsplash.com/photo-1542314831-068chttps://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=2070&auto=format&fit=cropd1dbfeeb?auto=format&fit=crop&w=1200&q=80",
+    "author": "Test Agent",
+    "category": "News Releases",
+    "slug": "persistence-test",
+    "publishedAt": "2026-01-21T02:14:38.172Z"
+  },
+  {
+    "slug": "waldorf-astoria-greece-peloponnese-scarlet-bay",
+    "title": "Waldorf Astoria to Debut in Greece",
+    "excerpt": "Hilton signs agreement to manage the new luxury resort, bringing the iconic Waldorf Astoria brand to Greece for the first time.",
+    "content": "<h2>A New Chapter in Luxury</h2><p>Hilton (NYSE: HLT) today announced the signing of an agreement with Scarlet Bay to manage the new <strong>Waldorf Astoria Peloponnese Scarlet Bay</strong>. This marks the debut of the iconic Waldorf Astoria brand in Greece, further expanding Hilton's luxury portfolio in Europe.</p><h3>Unrivaled Location</h3><p>Located on the southernmost tip of the Peloponnese peninsula, the resort will offer breathtaking views of the Aegean Sea. Guests will enjoy private beaches, world-class dining, and a state-of-the-art spa.</p><ul><li>Over 100 guest rooms and suites</li><li>15 private villas</li><li>Signature Waldorf Astoria Spa</li></ul><p>We are thrilled to bring Waldorf Astoria to Greece, said the Vice President of Development at Hilton. This property will set a new standard for luxury in the Mediterranean.</p>",
+    "coverImage": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2025-10-15T09:00:00Z",
+    "author": "Hilton Press",
+    "category": "News Releases"
+  },
+  {
+    "slug": "hilton-lifestyle-brands-growth",
+    "title": "Hilton Lifestyle Brands See Record Growth in 2025",
+    "excerpt": "Canopy, Tempo, and Motto brands continue to expand globally with 50 new signings in Q3.",
+    "content": "<p>Hilton's lifestyle category continues to lead the industry in net unit growth...</p>",
+    "coverImage": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2025-09-22T14:30:00Z",
+    "author": "Hilton Global",
+    "category": "Trends"
+  },
+  {
+    "slug": "sustainable-travel-initiative",
+    "title": "Travel with Purpose: New Sustainability Goals for 2030",
+    "excerpt": "Hilton reinforces its commitment to sustainable travel with ambitious new carbon reduction targets.",
+    "content": "<p>Our Travel with Purpose strategy is evolving to meet the challenges of tomorrow...</p>",
+    "coverImage": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2025-08-30T10:00:00Z",
+    "author": "ESG Team",
+    "category": "Sustainability"
+  },
+  {
+    "slug": "conrad-singapore-orchard-opening",
+    "title": "Conrad Singapore Orchard Opens its Doors",
+    "excerpt": "A reimagined urban oasis in the heart of Singapore's famous shopping district.",
+    "content": "<p>Experience the perfect blend of botanical beauty and modern luxury at the new Conrad Singapore Orchard...</p>",
+    "coverImage": "https://images.unsplash.com/photo-1565967511849-76a60a516170?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2025-11-05T08:00:00Z",
+    "author": "Asia Pacific Team",
+    "category": "Openings"
+  },
+  {
+    "slug": "lxr-hotels-resorts-bali-debut",
+    "title": "LXR Hotels & Resorts Makes Stunning Debut in Bali",
+    "excerpt": "The new cliffside resort offers unparalleled privacy and bespoke service in Indonesia's most coveted destination.",
+    "content": "<p>Overlooking the Indian Ocean, the newest addition to the LXR collection defines exclusive luxury...</p>",
+    "coverImage": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2025-11-12T11:00:00Z",
+    "author": "LXR Brand Team",
+    "category": "Openings"
+  },
+  {
+    "slug": "culinary-innovation-2026",
+    "title": "Top Culinary Trends Defining Luxury Hospitality in 2026",
+    "excerpt": "From zero-waste kitchens to hyper-local foraging, discover what's on the menu at Hilton's luxury properties.",
+    "content": "<p>Our chefs are leading the way in sustainable gastronomy, creating menus that tell the story of their region...</p>",
+    "coverImage": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2025-11-01T15:45:00Z",
+    "author": "Food & Beverage",
+    "category": "Trends"
+  },
+  {
+    "slug": "hilton-honors-app-update",
+    "title": "Hilton Honors App Introduces AI-Powered Concierge",
+    "excerpt": "Enhancing the guest experience with personalized recommendations and instant service requests.",
+    "content": "<p>The new update puts the power of a concierge in the palm of your hand, available 24/7...</p>",
+    "coverImage": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2025-10-28T09:30:00Z",
+    "author": "Technology & Innovation",
+    "category": "News Releases"
+  },
+  {
+    "slug": "waldorf-astoria-london-admiralty-arch",
+    "title": "Restoring History: Inside the Waldorf Astoria London Admiralty Arch",
+    "excerpt": "A behind-the-scenes look at the meticulous restoration of one of London's most historic landmarks.",
+    "content": "<p>Every stone tells a story. As we prepare to open our doors, we honor the heritage of this magnificent building...</p>",
+    "coverImage": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2025-10-20T13:00:00Z",
+    "author": "Design Team",
+    "category": "Design"
+  },
+  {
+    "slug": "signia-hilton-atlanta-events",
+    "title": "Signia by Hilton Atlanta Redefines the Convention Experience",
+    "excerpt": "With direct access to the Georgia World Congress Center, Signia by Hilton brings a new level of sophistication to meetings.",
+    "content": "<p>Meeting planners are finding a new favorite destination in Atlanta, where technology meets luxury...</p>",
+    "coverImage": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2025-10-10T10:15:00Z",
+    "author": "Meetings & Events",
+    "category": "News Releases"
+  },
+  {
+    "slug": "curio-collection-expansion-europe",
+    "title": "Curio Collection by Hilton Adds 10 Historic European Hotels",
+    "excerpt": "From a castle in Scotland to a villa in Tuscany, these unique properties offer one-of-a-kind localized experiences.",
+    "content": "<p>Curio Collection is all about the story of the destination. These new additions capture the essence of Europe's rich history...</p>",
+    "coverImage": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2025-09-15T16:00:00Z",
+    "author": "European Development",
+    "category": "Openings"
+  }
+]

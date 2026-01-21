@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hilton Stories Clone
 
-## Getting Started
+A Next.js 16 application that clones the core features of the [Hilton Stories](https://stories.hilton.com) website, specifically the luxury "Waldorf Astoria" aesthetic.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Home Page**: Featured article hero section and recent stories grid.
+- **Article List**: A clean, filterable-ready grid of news releases.
+- **Article Detail**: Rich text rendering with a focus on typography and readability (Serif + Sans).
+- **Submission System**: A functional client-side form to contribute new stories (mocked backend).
+- **Responsive Design**: Fully responsive layout using Tailwind CSS.
+- **SEO Optimized**: Uses Next.js App Router metadata.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **Fonts**: Playfair Display (Serif), Geist Sans (Sans)
+- **Data**: Mock API with local state (persisting during session).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## getting Started
 
-## Learn More
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Open the app**:
+   Visit [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Structure
 
-## Deploy on Vercel
+- `/app`: App Router pages and layouts.
+  - `/articles`: Article list and detail pages.
+  - `/submit`: Article submission page.
+- `/components`: Reusable UI components.
+  - `ArticleCard.tsx`: Card component for lists.
+  - `Navbar.tsx` / `Footer.tsx`: Global layout components.
+- `/lib`: Helper functions and mock data (`articles.ts`).
+- `/types`: TypeScript interfaces (`Article`).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Mock Data Usage
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The articles are served from a local mock in `lib/articles.ts`. To add more static articles, edit this file directly. 
+New articles submitted via the `/submit` page are added to the in-memory store and will appear in the specific list until the server restarts.
